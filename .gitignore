@@ -1,0 +1,28 @@
+# Uploaded reference archives (large, and source-product content must not be committed)
+*.zip
+thirukkuralsearch-main.zip
+
+# Installed agent skills / tooling artifacts
+.agents/
+skills-lock.json
+.taste-skill/
+shots/
+
+# Build and dependency output
+node_modules/
+dist/
+out/
+.next/
+.vite/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
