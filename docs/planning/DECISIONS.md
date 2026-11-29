@@ -38,7 +38,7 @@
 | D-020 | RLS | Default-deny on every exposed table | Planning baseline (Proposed) | Service role server-only; RLS gaps treated as security incidents. |
 | D-021 | Mobile | Deferred to phase 9, after web validation | Planning baseline (Proposed) | Expo/React Native evaluation only after a separate decision. |
 | D-022 | Generated interpretations | Optional, off retrieval path, never canonical | Deferred | Maps to a later ADR; not in first release. |
-| D-023 | Visual identity / tokens | **Both themes with a user toggle**: warm cream light + deep navy/indigo dark | Approved by user (2026-11-28) | Independent token sets, not inversions; exact values still need design signoff in `UI-SIGNOFF.md`. |
+| D-023 | Visual identity / tokens | Both themes with a user toggle | Superseded by D-051 | Space-dark only is now the approved direction. |
 | D-024 | Embedding model & dimensions | — | Open | Must be chosen by benchmark, not intuition. |
 | D-025 | Graph layout algorithm | — | Open | Offline dimensionality reduction; algorithm and parameters TBD. |
 | D-026 | Edge type vocabulary | Candidate set in `LLD.md` | Open | Must be ratified before schema is frozen. |
@@ -63,7 +63,14 @@
 | D-045 | Path-back highlight + ghost previews | Path to original seed highlighted; ghost markers for hidden neighbours | Planning baseline (Proposed) | Orientation and discoverability requirement. |
 | D-046 | Rendering medium | WebGL2 3D universe using bloom's core/ring1/ring2/ring3 model | Approved by user (2026-11-28) | World-class UI/UX quality bar; renderer owns positions, React owns structure. |
 | D-047 | Theme system | Both themes with a persistent user toggle | Approved by user (2026-11-28) | Independent token sets, not inversions; exact values pending design signoff. |
-| D-048 | Visual identity direction | Original glassmorphic 3D universe; home page IS the universe; controls submerged | Approved by user (2026-11-28) | Explicitly not a copy of the bloom site. See `UI-DESIGN.md §0` and `wireframes/`. |
+| D-048 | Visual identity direction | Original glassmorphic 3D universe; home page IS the universe; controls submerged | Superseded by D-049 | Retained for history; the astronaut/space brief replaces the abstract-core direction. |
+| D-049 | Product identity | Cinematic interstellar knowledge explorer — visible astronaut, spacecraft, outer-space knowledge graph | Approved by user (2026-11-29) | From the user's design brief. See `UI-DESIGN.md §0`. |
+| D-050 | Astronaut & spacecraft assets | Original procedural Three.js geometry — no external or licensed assets | Approved by user (2026-11-29) | Must remain clearly visible, never tiny or merely decorative. |
+| D-051 | Theme direction | Space-dark only: deep black / midnight blue / cosmic navy | Approved by user (2026-11-29) | Supersedes the dual-theme toggle in D-023 / D-047. |
+| D-052 | Main-screen controls | Hybrid: minimal glass top pill (brand + Explore/Saved + prominent search), submerged zoom/reset | Approved by user (default, 2026-11-29) | User did not answer the controls question; hybrid was the recommended option. |
+| D-053 | Reading panel | Dark translucent, flat non-perspective text, full provenance, closes to exact camera state | Approved by user (2026-11-29) | Mobile bottom sheet; normal vertical scroll. |
+| D-054 | Motion control | Reduced-motion mode and skip-transition control required | Approved by user (2026-11-29) | Cinematic transitions must be brief and skippable. |
+| D-055 | Astronaut realism | **Rigged CC0 3D astronaut** (3DAssets.dev) with wave animation + group drift; no background photograph, no spacecraft in frame | Approved by user (2026-11-29) | User explicitly rejected background imagery and the spacecraft. Paid generation unavailable (credits). Asset is CC0 1.0, no attribution required; credit kept in the scene dock for clarity. |
 
 ## 3. Provenance rule
 

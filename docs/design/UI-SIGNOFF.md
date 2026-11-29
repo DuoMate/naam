@@ -75,8 +75,13 @@ An empty approval field means **not approved**. Silence is never treated as cons
 - [ ] 3D WebGL2 universe uses bloom-style core/ring1/ring2/ring3 unfolding with re-centring and pruning.
 - [ ] Both themes implemented as independent token sets with a persistent user toggle and AA contrast in each.
 - [ ] World-class polish bar met: lighting/depth, typography over scene, micro-interactions, complete states, 60fps on target devices.
-- [ ] Home page is a live WebGL universe with glassmorphic, submerged controls — not a copied reference layout.
-- [ ] One orchestrated entrance; motion answers user input only; reduced-motion and non-WebGL fallback verified.
+- [ ] Home page is a live WebGL universe with a clearly visible astronaut and distant spacecraft — not a copied reference layout.
+- [ ] One orchestrated entrance; motion answers user input only; reduced-motion and skip-transition controls work.
+- [ ] Interface is minimal and legible: no crowded HUD, no tiny or low-contrast text.
+- [ ] Search journey is brief, cinematic, skippable, and uses real retrieval results only.
+- [ ] Typed nodes (concept/passage/work/author/theme) and typed edges are labelled; similarity is never presented as agreement.
+- [ ] Reading panel text is flat, scrollable, provenance-rich, and restores exact camera state on close.
+- [ ] 2D/list fallback verified on a device without comfortable WebGL.
 
 ### 4.5 Accessibility
 

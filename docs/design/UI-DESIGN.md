@@ -5,17 +5,57 @@
 > **Signoff record:** `UI-SIGNOFF.md` — currently **not signed**.
 > **Companion:** `HLD.md`, `LLD.md`, `../planning/SCOPE.md`.
 
-## 0. Creative direction (user-confirmed, 2026-11-28)
+## 0. Core visual direction — interstellar knowledge explorer (approved 2026-11-29)
 
-The user explicitly rejected a copy of bloom. scrollsearch must be **original and distinctive**:
+> **One idea:** *You are an explorer in endless outer space, discovering the wisdom of humanity.* Cinematic outer space. Visible astronaut. Clean interface. Real knowledge graph. Effortless exploration.
 
-- **The home page is the universe.** There is no separate "landing page then app" split. WebGL renders a living 3D starfield on first load, with the core, orbits, typed nodes and threads already present.
-- **Glassmorphism is the material language.** Frosted translucent surfaces, hairline light borders, inner highlight and soft glow over a deep environment (or a warm pearl environment in light theme).
-- **Controls are submerged.** Search, suggestions, screen navigation and legend float *inside* the scene as low-opacity glass objects that come forward on hover/focus — not a toolbar or dashboard chrome.
-- **One orchestrated entrance** on load; motion answers user action (orbit, hover, expand, camera fly). No decorative scroll animation, no idle noise beyond a breathing core.
-- **World-class bar:** instant feel, 60fps, keyboard and screen-reader parity, reduced-motion path, and a static fallback when WebGL is unavailable.
+### Space environment
 
-Reference implementation: `wireframes/index.html` + `wireframes/js/universe3d.js` (Three.js via ESM, raycast picking, OrbitControls, one point cloud, generated glow sprite, HTML-projected labels).
+- Deep black / midnight-blue / cosmic navy background with stars, distant galaxies, nebulae and cosmic dust; natural atmospheric depth.
+- A **clearly visible astronaut** floats in the main experience — recognizable, with soft rim lighting, never tiny or merely decorative.
+- A **futuristic spacecraft** sits in the distant background, with subtle movement and an engine glow.
+- Glowing knowledge nodes and delicate typed connections float through the environment.
+
+### Interface clarity — highest priority
+
+The interface must never look like a spaceship control panel. No crowded HUD, overlapping information, tiny text, low contrast, excessive neon or decorative futurism. Use minimal glass elements, clear hierarchy, readable typography, consistent spacing, restrained glow, and strong content/background contrast. **Immersion comes from the scene; the interface stays effortless.**
+
+### Main screen
+
+- **Top:** minimal brand mark, one prominent search field, simple Explore / Saved links, and a motion control.
+- **Centre:** astronaut visibly floating; spacecraft distant; labelled knowledge nodes and subtle connections around the exploration area.
+- **Bottom / side:** minimal zoom, reset-to-universe, optional exploration guidance. Keep the astronaut and nodes unobstructed.
+
+### Search journey
+
+1. User submits a real natural-language question.
+2. Astronaut and spacecraft appear to travel; camera moves smoothly to the relevant cluster.
+3. Relevant nodes illuminate progressively; related concepts and passages become visible.
+4. Animation is cinematic but brief — never a long wait before results.
+5. Results come from the retrieval system — never randomly generated decorative nodes.
+
+### Graph interaction
+
+Node types: **Concept, Passage, Work, Author, Theme** — distinguished by shape, label and treatment, never color alone. Edge types: **semantic similarity, shared concept, thematic relationship, contrast, source relationship** — each typed and provenance-bearing. Semantic proximity is a retrieval signal, **never** evidence of agreement.
+
+Selecting a node highlights it, emphasizes its neighbours, and opens a clean panel with passage, source, canonical reference, author, original language, translation and context where available.
+
+### Reading panel
+
+- Dark, slightly translucent background; flat, properly aligned, non-perspective text; comfortable line spacing.
+- Normal vertical scrolling; clear close button.
+- Closing returns to the **exact** graph position and camera view.
+- Mobile: bottom sheet with preserved readability.
+
+### Palette and motion
+
+Deep black, midnight blue, cosmic navy, soft white, muted cyan, restrained violet, subtle warm highlights. Gentle astronaut float, subtle spacecraft drift, occasional distant particles, smooth camera transitions. No continuous distracting motion, camera shake or particle overload. Reduced-motion and skip-transition controls are mandatory.
+
+### Responsive and fallback
+
+Desktop / laptop / tablet / mobile: keep the astronaut visible, search immediately accessible, simplify the graph where needed, touch-friendly node selection, bottom-sheet detail. Provide a lightweight 2D graph/list fallback for devices that cannot render 3D comfortably.
+
+Reference implementation: `wireframes/index.html` + `wireframes/js/universe3d.js`.
 
 ## 1. Design principles
 

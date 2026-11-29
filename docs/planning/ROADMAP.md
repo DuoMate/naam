@@ -3,6 +3,19 @@
 > **Status:** DRAFT — planning baseline, pending signoff.
 > **Rule:** Every phase has an exit gate with verifiable evidence. A phase cannot be called complete on "code written" alone.
 
+## Design evolution (2026-11-29)
+
+The user supplied a new product brief: **cinematic interstellar knowledge explorer**. It supersedes the abstract-core direction in `design/NEURAL-UNFOLD-PLAN.md` for visual identity and main-screen composition. The retrieval, rights, data and boundary rules are unchanged.
+
+- The **home page is outer space**: deep black/midnight blue, stars, nebulae, cosmic dust.
+- A clearly visible **astronaut** floats in the scene, with a distant **spacecraft** behind.
+- Knowledge is an explorable graph of glowing, labelled, typed nodes.
+- Search triggers a brief cinematic camera/ship journey to the relevant cluster; results come from retrieval, never decorative random nodes.
+- A flat, readable **passage panel** closes back to the exact previous camera view.
+- Interface stays minimal and legible; effects never fight usability.
+
+See `DECISIONS.md` D-049…D-054 and `design/UI-DESIGN.md §0`.
+
 ## 0. Master sequence
 
 | Stage | Name | Status |
@@ -41,8 +54,9 @@
 
 - **Goal:** Prove the universe can render and navigate at scale before committing content.
 - **Deliverables:** instanced-node scene (target: 10k synthetic nodes), camera controls, LOD/culling, reduced-motion and 2D fallback, basic perf trace.
-- **Exit gate:** stable frame budget on target devices; node types distinguishable without color alone; accessible fallback present.
-- **Evidence:** benchmark trace, screenshots, accessibility check.
+- **Additional deliverables (space brief):** visible procedural astronaut and distant spacecraft; cinematic camera/ship search journey; typed node shapes including Author and Theme; minimal HUD with prominent search.
+- **Exit gate:** stable frame budget on target devices; astronaut and spacecraft clearly recognizable and never occluding nodes or text; node types distinguishable without color alone; reduced-motion/skip-transition path works; accessible fallback present.
+- **Evidence:** benchmark trace, 1440/1024/768/390 screenshots, accessibility check.
 
 ### 2 — Security and data foundation
 
@@ -76,8 +90,9 @@
 
 - **Goal:** Join search, camera navigation, bounded neighborhood and passage detail into one complete vertical slice.
 - **Deliverables:** `/v1/*` endpoints, typed API client, search→camera flow, detail panel/bottom sheet preserving graph state, list fallback.
-- **Exit gate:** the full MVP slice described in `SCOPE.md §5` works and passes build, tests, evaluation and performance checks.
-- **Evidence:** recorded walkthrough, test results, benchmark report.
+- **Additional deliverables (space brief):** typed relationship legend (semantic, shared concept, theme, contrast, source) with "similarity is not agreement" wording; passage panel with source, canonical reference, author, original language, translation and context; panel close restores exact camera state.
+- **Exit gate:** the full MVP slice described in `SCOPE.md §5` works and passes build, tests, evaluation and performance checks; search journey completes within the agreed brief duration and is skippable; no generated decorative results.
+- **Evidence:** recorded walkthrough, test results, benchmark report, panel-close camera-state check.
 
 ### 7 — Beta hardening
 

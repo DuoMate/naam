@@ -4,7 +4,11 @@
 
 ## How to open
 
-> The home page loads Three.js 0.185.1 as an ES module from a CDN, so the browser needs network access on first load. Without WebGL it falls back to a static CSS universe. Interactions: drag to orbit, scroll to zoom, hover/click a star, theme toggle in the top-right, search flies the camera to a matching node.
+> The home page loads Three.js 0.185.1 as an ES module from a CDN, so the browser needs network access on first load. Without WebGL it falls back to a static CSS universe.
+>
+> **Rigged astronaut:** `assets/astronaut.glb` — CC0 1.0 astronaut from 3DAssets.dev, loaded with GLTFLoader and animated with AnimationMixer (wave clip) plus continuous group drift. No background image. No spacecraft in frame (user request). A procedural astronaut remains only as a load-failure fallback.
+>
+> **High-fidelity wireframe:** layered starfield with round twinkling stars, cosmic dust, softly masked nebulae, restrained bloom, depth fog, typed knowledge nodes and edge styles, cinematic camera journey and progressive node illumination. Space-dark only. Controls: prominent search + Explore/Saved top pill, submerged zoom/reset/legend/screen docks, reduced-motion toggle. Interactions: drag to orbit, scroll to zoom, hover/click a star to open the flat reading panel, search flies the camera to a matching node.
 
 Serve the folder (recommended for ES modules):
 
